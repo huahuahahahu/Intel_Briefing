@@ -1,0 +1,151 @@
+# 🌐 全球情报日报 (Global Intel Briefing)
+**日期:** 2026-12-14
+**生成时间:** 11:02
+**数据源:** HN, GitHub, 36Kr, WallStreetCN, V2EX, PH, ArXiv, X, TechCrunch, MIT TR
+
+---
+
+## 🛠️ 技术趋势 (Tech Trends)
+> Hacker News + GitHub Trending
+
+### 1. [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
+📍 TechCrunch | 🔥 🔥 Featured | 🕒 Sun, 13 Dec 2026
+
+### 2. [The best apps to make new friends right now](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/)
+📍 TechCrunch | 🔥 🔥 Featured | 🕒 Sun, 13 Dec 2026
+
+### 3. [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+📍 TechCrunch | 🔥 🔥 Featured | 🕒 Sun, 13 Dec 2026
+
+### 4. [The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
+📍 TechCrunch | 🔥  | 🕒 Sun, 13 Dec 2026
+
+### 5. [TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)
+📍 TechCrunch | 🔥  | 🕒 Sun, 13 Dec 2026
+
+### 6. [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+📍 TechCrunch | 🔥 🔥 Featured | 🕒 Sun, 13 Dec 2026
+
+### 7. [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
+📍 TechCrunch | 🔥 🔥 Featured | 🕒 Sun, 13 Dec 2026
+
+### 8. [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
+📍 TechCrunch | 🔥  | 🕒 Sat, 12 Dec 2026
+
+### 9. [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+📍 TechCrunch | 🔥 🔥 Featured | 🕒 Sat, 12 Dec 2026
+
+### 10. [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+📍 TechCrunch | 🔥 🔥 Featured | 🕒 Sat, 12 Dec 2026
+
+## 💰 资本动向 (Capital Flow)
+> 36Kr + 华尔街见闻
+
+*暂无数据*
+
+## 📚 学术前沿 (Research)
+> ArXiv AI/ML Papers
+
+### 1. [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](https://arxiv.org/abs/2612.19037v1)
+👤 Qinpei Luo, Ruichun Ma | 📅 2026-12-11
+
+**详情:** Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.
+
+### 2. [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034v1)
+👤 Sara Pieri, Paul Pacaud | 📅 2026-12-11
+
+**详情:** Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.
+
+### 3. [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](https://arxiv.org/abs/2612.19031v1)
+👤 Yining Yuan, Weiru Liu | 📅 2026-12-11
+
+**详情:** Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without sanctions, no regime sustains its enforcement-phase compliance. To close this internalisation gap, we introduce a self-sanction critic that learns the sanctions associated with an agent's actions and applies the predicted cost internally once external enforcement is withdrawn. The critic internalised the norm under individual, peer and hybrid sanctions.
+
+### 4. [EigenMark : Robust and Undetectable Image Watermarking](https://arxiv.org/abs/2612.19030v1)
+👤 Syamantak Kumar, Brian Jiang | 📅 2026-12-11
+
+**详情:** We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion. Motivated by the observation that different edits affect different latent directions, we analyze how editing perturbations propagate through diffusion inversion. Under a Gaussian data model, we show that inversion can attenuate perturbations along directions with large data variance. Drawing on high-dimensional covariance estimation, we learn stable subspaces from latent recovery errors by exploiting covariance structure in the Fourier basis. Building on Gunn, Zhao, and Song (ICLR, 2025), we embed pseudorandom codewords in the learned orthonormal subspace. Under an anisotropic Gaussian recovery-error model, we establish a regime in which restricting the code to low-variance coordinates yields asymptotically perfect detection, whereas the full-dimensional detector has no asymptotic power beyond its false-positive rate. Our construction preserves the marginal generation distribution and inherits computational undetectability under the PRC security assumptions. EigenMark demonstrates substantial improvements in robustness over existing watermarking algorithms without compromising image quality. Across 16 edits, mean detection improves over the full-dimensional PRC watermark of Gunn et al. from 66.6% to 95.0% on MS-COCO and from 67.3% to 96.3% on Stable Diffusion Prompts.
+
+### 5. [A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](https://arxiv.org/abs/2612.19026v1)
+👤 Dheeraj Vattikonda, Michael Noukhovitch | 📅 2026-12-11
+
+**详情:** Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$τ$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choice, resource availability, and coordination affect the resulting Pareto trade-offs. Our results show that high booking rates do not necessarily translate into good outcomes for both sides. Even strong models leave substantial room to improve joint outcomes, revealing limitations that evaluations focused on task completion alone do not capture.
+
+## 💎 产品精选 (Product Gems)
+> Product Hunt Today
+
+### 1. [Buffy by Freebuff](https://www.producthunt.com/posts/buffy-by-freebuff)
+> Your 100% free, unlimited personal AI assistant
+🔥 605 votes
+
+### 2. [Bond](https://www.producthunt.com/posts/bond-721)
+> The AI manager for your work
+🔥 563 votes
+
+### 3. [hiCreator](https://www.producthunt.com/posts/hicreator)
+> Turn a product link into a signed influencer campaign
+🔥 551 votes
+
+### 4. [RankSpot](https://www.producthunt.com/posts/rankspot-2)
+> Pay-as-you-go SEO and AI Search execution layer for agents
+🔥 477 votes
+
+### 5. [Kilo Desktop](https://www.producthunt.com/posts/kilo-desktop)
+> Run coding agents side by side in one window
+🔥 457 votes
+
+### 6. [Hub](https://www.producthunt.com/posts/hub-d3d2bb55-5f42-4355-98fe-d7e0b636a030)
+> Run 100 Claude Code or Codex sessions like 5
+🔥 455 votes
+
+### 7. [TheBold](https://www.producthunt.com/posts/thebold)
+> Turn execution into meetings with investors
+🔥 447 votes
+
+### 8. [Creatify Max](https://www.producthunt.com/posts/creatify-max)
+> Your ad teammate, from strategy to creation to launch
+🔥 443 votes
+
+## 🗨️ 社交热议 (Social)
+> Reddit + X (Twitter) — AI/Tech Discussions
+
+*暂无数据 (Reddit sensor 不可用，Grok 不可用)*
+
+## 🗣️ 社区热点 (Community)
+> V2EX 热门
+
+### 1. [提车了](https://www.v2ex.com/t/1264402)
+💬 162 replies
+
+### 2. [纳指回撤 17% 后，定投和一次性买入怎么选？｜老倔驴分享](https://www.v2ex.com/t/1264394)
+💬 142 replies
+
+### 3. [这个月杠杆赚了 32.1W 刀，怎么运回国难住我了，特来请教](https://www.v2ex.com/t/1264519)
+💬 139 replies
+
+### 4. [20261214 深圳买车买哪个油车还是电车？](https://www.v2ex.com/t/1264437)
+💬 118 replies
+
+### 5. [[送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio](https://www.v2ex.com/t/1264572)
+💬 88 replies
+
+## 💡 深度洞察 (Insights)
+> HN Top Blogs + MIT Technology Review — 精选深度分析
+
+### 1. [Doctors are getting paid $500 an hour to create AI clones of themselves](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/)
+📍 James O'Donnell | 📅 Mon, 14 Dec 2026
+
+### 2. [Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)
+📍 Tariq Shaukat | 📅 Fri, 11 Dec 2026
+
+### 3. [The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/)
+📍 Thomas Macaulay | 📅 Fri, 11 Dec 2026
+
+### 4. [Four not-quite-breakthroughs that will shape 2027](https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/)
+📍 Amy Nordrum | 📅 Fri, 11 Dec 2026
+
+### 5. [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/)
+📍 Jessica Hamzelou | 📅 Fri, 11 Dec 2026
+
+---
+*报告由 Unified Intelligence Engine V2 自动生成*
